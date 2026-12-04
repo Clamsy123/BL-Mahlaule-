@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BL Mahlaule Attorneys | Polokwane</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#F8F5EF;color:#222;line-height:1.6}
+.container{width:100%;max-width:1100px;margin:0 auto;padding:0 16px}
+
+/* TOP BAR + LEFT MENU BUTTON */
+.topbar{background:#0A0A6B;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:12px 14px;position:sticky;top:0;z-index:100}
+.menu-btn{background:#C9A227;color:#000;border:0;font-size:22px;font-weight:800;padding:8px 14px;border-radius:10px;cursor:pointer;width:auto}
+.topbar b{font-size:15px;letter-spacing:1px}
+.topbar span{font-size:13px;opacity:.9}
+
+/* LEFT SIDE MENU */
+.sidenav{height:100%;width:0;position:fixed;z-index:200;top:0;left:0;background:#0A0A6B;overflow-x:hidden;transition:0.35s;padding-top:20px;box-shadow:4px 0 20px rgba(0,0,0,.3)}
+.sidenav.open{width:270px}
+.sidenav .close{position:absolute;top:8px;right:16px;font-size:32px;color:#fff;text-decoration:none;cursor:pointer}
+.sidenav .nav-logo{width:110px;margin:10px auto 6px;display:block;border-radius:10px}
+.sidenav h3{color:#FFD700;text-align:center;font-size:15px;letter-spacing:2px;margin-bottom:14px}
+.sidenav a{display:block;padding:14px 20px;text-decoration:none;font-size:16px;color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+.sidenav a:hover,.sidenav a:active{background:#C9A227;color:#000}
+.sidenav .nav-call{background:#C9A227;color:#000;font-weight:800;text-align:center;margin:16px 14px;border-radius:12px;border:0}
+.overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.5);z-index:150}
+.overlay.show{display:block}
+
+header{background:#fff;color:#0A0A6B;text-align:center;padding:20px 16px 16px}
+header .logo-img{width:180px;max-width:70%;height:auto;margin:0 auto 6px;display:block}
+header p{margin-top:10px;font-size:clamp(13px,3.5vw,16px);color:#222}
+.gold{background:#C9A227;color:#000;overflow:hidden;white-space:nowrap;padding:13px 0;font-weight:800;letter-spacing:1px;font-size:clamp(12px,3.5vw,16px)}
+.gold-track{display:inline-block;white-space:nowrap;animation:moveRight 12s linear infinite}
+@keyframes moveRight{0%{transform:translateX(-100%)}100%{transform:translateX(100vw)}}
+.hero{text-align:center;padding:28px 16px}
+.hero h3{font-size:clamp(24px,6.5vw,44px);line-height:1.2}
+.hero p{margin:14px auto;max-width:700px;font-size:clamp(14px,4vw,17px)}
+.notice{background:#fff;border:4px solid #C9A227;border-radius:18px;padding:22px;margin:0 auto 22px;max-width:900px;text-align:center;animation:blinkBox 1.4s infinite}
+@keyframes blinkBox{0%{border-color:#C9A227;background:#fff;box-shadow:0 0 0 rgba(201,162,39,0)}50%{border-color:#FF0000;background:#FFF8E1;box-shadow:0 0 18px rgba(255,0,0,.35)}100%{border-color:#C9A227;background:#fff;box-shadow:0 0 0 rgba(201,162,39,0)}}
+.notice-inner{animation:blinkAll 1.1s infinite}
+@keyframes blinkAll{0%{opacity:1}50%{opacity:0.15}100%{opacity:1}}
+.notice b{font-size:clamp(14px,4vw,18px)}
+.notice h4{font-size:clamp(20px,5.5vw,28px);margin:10px 0}
+.notice .addr{font-size:clamp(17px,5vw,24px);font-weight:800;margin-top:10px;line-height:1.6}
+.services{width:100%;max-width:1100px;margin:0 auto;padding:0 16px 10px;display:grid;gap:14px;grid-template-columns:1fr}
+.card{background:#fff;padding:18px;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.card b{font-size:clamp(15px,4vw,18px)}
+.card p{font-size:clamp(13px,3.8vw,15px);color:#555;margin-top:6px}
+.contact{background:#0A0A6B;color:#fff;padding:30px 16px;text-align:center}
+.contact h2{font-size:clamp(20px,5.5vw,30px)}
+.contact p{font-size:clamp(13px,3.8vw,16px);word-break:break-word}
+.btn{display:block;background:#C9A227;color:#000;text-decoration:none;font-weight:800;padding:15px 12px;border-radius:30px;margin:12px auto;max-width:360px;font-size:clamp(14px,4vw,16px);text-align:center}
+.btn.white{background:#fff}
+.form{background:#fff;padding:24px 16px;max-width:700px;margin:0 auto;border-radius:18px}
+.form h3{text-align:center;font-size:clamp(19px,5vw,26px)}
+.form p{text-align:center;color:#555;margin:8px 0 16px;font-size:clamp(13px,3.8vw,15px)}
+input,select,textarea{width:100%;padding:14px;border:1px solid #ddd;border-radius:12px;margin-bottom:12px;font-size:16px;-webkit-appearance:none}
+select{background:#fff url("data:image/svg+xml;utf8,[STRIPPED]") no-repeat right 14px center;background-size:16px;cursor:pointer}
+button{width:100%;background:#0A0A6B;color:#fff;border:0;padding:16px;border-radius:30px;font-weight:800;font-size:16px;cursor:pointer}
+footer{text-align:center;padding:22px 10px 18px;font-size:clamp(11px,3.5vw,13px);color:#777;background:#fff}
+footer .footer-logo{width:120px;max-width:50%;height:auto;margin:0 auto 10px;display:block}
+@media(min-width:600px){.services{grid-template-columns:1fr 1fr}.hero{padding:36px 20px}.contact .btns{display:flex;gap:12px;justify-content:center;max-width:700px;margin:0 auto}.contact .btn{flex:1;margin:12px 0}}
+@media(min-width:900px){.services{grid-template-columns:1fr 1fr 1fr 1fr}.hero{padding:48px 20px}.notice{padding:28px}}
+@media(max-width:360px){header{padding:24px 10px 18px}.btn{padding:13px 8px}input,select,textarea{padding:12px;font-size:15px}}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+<button class="menu-btn" onclick="openNav()">☰ MENU</button>
+<b>BL MAHLAULE</b>
+<span>Polokwane</span>
+</div>
+
+<!-- LEFT MENU -->
+<div id="mySidenav" class="sidenav">
+<span class="close" onclick="closeNav()">×</span>
+<img class="nav-logo" src="https://i.ibb.co/rK61Pp6R/ddbb2a31-bfa4-94d3-edbf-a12d9f4d0026.jpg" alt="Logo">
+<h3>BL MAHLAULE ATTORNEYS</h3>
+<a href="#home" onclick="closeNav()">🏠 Home</a>
+<a href="#notice" onclick="closeNav()">📢 Notice - We Have Moved</a>
+<a href="#services" onclick="closeNav()">⚖️ Our Services</a>
+<a href="#contact" onclick="closeNav()">📞 Contact Us</a>
+<a href="#callback" onclick="closeNav()">📝 Request A Call Back</a>
+<a href="tel:+27826238243">📞 Call: 082 623 8243</a>
+<a href="https://wa.me/27826238243">💬 WhatsApp Us</a>
+<a class="nav-call" href="#callback" onclick="closeNav()">REQUEST A CALL BACK →</a>
+</div>
+<div id="overlay" class="overlay" onclick="closeNav()"></div>
+
+<header id="home">
+<img class="logo-img" src="https://i.ibb.co/rK61Pp6R/ddbb2a31-bfa4-94d3-edbf-a12d9f4d0026.jpg" alt="BL Mahlaule Attorneys Logo">
+<p>Polokwane Central • Limpopo</p>
+</header>
+
+<div class="gold"><span class="gold-track">⚖️ YOUR LEGAL ISSUES ARE OURS ⚖️ &nbsp;&nbsp;&nbsp; ⚖️ YOUR LEGAL ISSUES ARE OURS ⚖️ &nbsp;&nbsp;&nbsp; ⚖️ YOUR LEGAL ISSUES ARE OURS ⚖️</span></div>
+
+<div class="hero">
+<h3>We Fight For Your Rights.<br>We Deliver Results.</h3>
+<p>At BL Mahlaule Attorneys, we understand that legal problems can change your life. Whether you were arrested, injured in an accident, or need help with family matters — we stand with you, we listen, and we fight until you get justice.</p>
+<p><b>Trusted • Professional • Affordable • Results Driven</b></p>
+</div>
+
+<div class="container" id="notice">
+<div class="notice">
+<div class="notice-inner">
+<b>📢 NOTICE OF CHANGE OF OFFICE ADDRESS</b>
+<h4>We Have Moved!</h4>
+<p>Effective from <b>02nd February 2026</b> our new address is:</p>
+<p class="addr">42A SCHOEMAN STREET<br>LANGA PROPERTY ESTATE<br>POLOKWANE CENTRAL</p>
+<p style="margin-top:10px">All other contact details remain unchanged.</p>
+</div>
+</div>
+</div>
+
+<div class="services" id="services">
+<div class="card"><b>⚖️ Criminal Law</b><p>Arrested? Charged? We defend your rights and fight for bail and fair trial.</p></div>
+<div class="card"><b>📄 Civil & Eviction</b><p>Disputes, evictions, and civil claims. We protect your property and your rights.</p></div>
+<div class="card"><b>🚨 Unlawful Arrest Claims</b><p>Were you arrested for no reason? You may be owed compensation. We claim for you.</p></div>
+<div class="card"><b>❤️ Divorce</b><p>Divorce, child maintenance and custody — handled with care and respect.</p></div>
+<div class="card"><b>🔓 Bail Application</b><p>Fast bail applications so you or your loved one can go home quickly.</p></div>
+<div class="card"><b>📝 Wills & Contracts</b><p>Drafting of wills and contracts to protect your family and your business.</p></div>
+<div class="card"><b>🚗 Road Accident Fund Claims</b><p>Injured in a car accident? We help you claim from RAF — no win, no stress.</p></div>
+<div class="card"><b>🚙 Motor Collision Claims</b><p>Car accident? Damaged car? We help you claim for repairs and losses.</p></div>
+</div>
+
+<div class="contact" id="contact">
+<h2>Need A Lawyer Today?</h2>
+<p style="margin:8px 0">Free first consultation. Call or WhatsApp us now.</p>
+<div class="btns">
+<a class="btn" href="tel:+27826238243">📞 CALL: 082 623 8243</a>
+<a class="btn white" href="https://wa.me/27826238243">💬 WHATSAPP US</a>
+</div>
+<p style="margin-top:14px">📧 mahlaulebasani@gmail.com</p>
+<p style="margin-top:6px">📍 42A Schoeman Street, Langa Property Estate, Polokwane Central</p>
+</div>
+
+<br>
+<div class="form" id="callback">
+<h3>Request A Call Back</h3>
+<p>Fill this form, it will open WhatsApp and send to us.</p>
+<input id="name" type="text" autocomplete="name" placeholder="Your Full Name">
+<input id="phone" type="tel" inputmode="numeric" pattern="[0-9]*" autocomplete="tel" placeholder="Your Phone Number e.g. 082 623 8243">
+<select id="help">
+<option value="">What do you need help with?</option>
+<option>Criminal Case</option>
+<option>Bail Application</option>
+<option>Unlawful Arrest Claim</option>
+<option>Divorce</option>
+<option>Road Accident Fund Claim</option>
+<option>Motor Collision Claim</option>
+<option>Wills & Contracts</option>
+<option>Eviction / Civil</option>
+<option>Other</option>
+</select>
+<textarea id="msg" rows="4" placeholder="Tell us briefly what happened..."></textarea>
+<button onclick="sendWA()">SEND REQUEST ON WHATSAPP →</button>
+<p id="thanks" style="display:none;color:green;font-weight:800;margin-top:12px">✅ Thank you! WhatsApp is opening... We will reply soon.</p>
+</div>
+<br>
+
+<footer>
+<img class="footer-logo" src="https://i.ibb.co/rK61Pp6R/ddbb2a31-bfa4-94d3-edbf-a12d9f4d0026.jpg" alt="BL Mahlaule Attorneys Logo">
+© 2026 BL Mahlaule Attorneys — Your legal issues are ours.<br>Website built by Jonas | Makgakgapate
+</footer>
+
+<script>
+function openNav(){document.getElementById("mySidenav").classList.add("open");document.getElementById("overlay").classList.add("show");}
+function closeNav(){document.getElementById("mySidenav").classList.remove("open");document.getElementById("overlay").classList.remove("show");}
+function sendWA(){
+let n=document.getElementById('name').value;
+let p=document.getElementById('phone').value;
+let h=document.getElementById('help').value;
+let m=document.getElementById('msg').value;
+if(!n || !p){alert("Please fill your name and phone number");return;}
+if(!h){alert("Please choose what you need help with");return;}
+let text="Hello BL Mahlaule Attorneys,%0A%0ANew Request From Website%0A%0AName: "+encodeURIComponent(n)+"%0APhone: "+encodeURIComponent(p)+"%0ANeed help with: "+encodeURIComponent(h)+"%0AMessage: "+encodeURIComponent(m);
+document.getElementById('thanks').style.display='block';
+window.open("https://wa.me/27826238243?text="+text,"_blank");
+}
+</script>
+</body>
+</html>
